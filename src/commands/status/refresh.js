@@ -42,7 +42,7 @@ module.exports = async (client, interaction) => {
   const changeUnix = Math.floor(result.lastChangeAt.getTime() / 1000);
   return client.succNormal(
     {
-      text: "L'embed de statut Launched a été mis à jour sur place (aucun message renvoyé).",
+      text: "Statut actualisé.",
       fields: [
         { name: "📺┆Salon", value: `<#${result.channelId}>`, inline: true },
         {

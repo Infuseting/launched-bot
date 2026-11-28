@@ -302,7 +302,7 @@ function buildStatusEmbed(snapshot, options = {}) {
     `**Dernière mise à jour :** <t:${changeUnix}:f> (<t:${changeUnix}:R>)`,
     `**Dernier contrôle :** <t:${checkedUnix}:R> (<t:${checkedUnix}:T>)`,
     intervalSeconds
-      ? `**Fréquence :** mise à jour automatique toutes les **${formatDurationSeconds(intervalSeconds)}** (message édité sans spam)`
+      ? `**Actualisation :** toutes les **${formatDurationSeconds(intervalSeconds)}**`
       : null,
   ]
     .filter(Boolean)
@@ -319,7 +319,7 @@ function buildStatusEmbed(snapshot, options = {}) {
       { name: "🕒┆Suivi & Actualisation", value: trackingLines, inline: false },
     )
     .setFooter({
-      text: "Launched Status • Édition en direct sans nouveau message",
+      text: "Launched Status",
     })
     .setTimestamp(checkedAt);
 

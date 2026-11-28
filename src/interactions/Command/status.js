@@ -16,7 +16,7 @@ module.exports = {
       subcommand
         .setName("setup")
         .setDescription(
-          "Installer ou reconfigurer l'embed auto-actualisé (modifié sans spam)",
+          "Configurer le panneau de statut",
         )
         .addChannelOption((option) =>
           option

@@ -89,8 +89,8 @@ module.exports = async (client, interaction) => {
   return client.succNormal(
     {
       text: reusableMessage
-        ? "Le panneau de statut Launched a été reconfiguré sans renvoyer de nouveau message."
-        : "Le panneau de statut en direct Launched a été installé.",
+        ? "Panneau de statut reconfiguré."
+        : "Panneau de statut installé.",
       fields: [
         { name: "📺┆Salon", value: `${targetChannel}`, inline: true },
         {
