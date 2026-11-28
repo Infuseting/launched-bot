@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.git
+.github
+.vscode
+node_modules
+npm-debug.log*
+*.log
+logs
+src/logs
+compose.yaml
+Dockerfile
+.dockerignore
+README.md
+LICENSE

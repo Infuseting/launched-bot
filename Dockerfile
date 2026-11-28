@@ -15,10 +15,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Copy dependency manifests first for optimal Docker layer caching
 COPY package*.json ./
 
-# Clean cache and compile native bindings directly in the container environment
-RUN npm ci && npm rebuild canvas --build-from-source
+# Install production dependencies and compile native canvas bindings
+RUN npm ci --omit=dev && npm rebuild canvas --build-from-source
 
-# Copy remaining source files
-COPY . .
+# Copy remaining source files and drop root privileges
+COPY --chown=node:node . .
+
+USER node
 
 CMD ["npm", "start"]
