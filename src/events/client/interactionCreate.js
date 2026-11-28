@@ -305,6 +305,10 @@ module.exports = async (client, interaction) => {
     );
   }
 
+  if (interaction.customId == "Launched_status_refresh") {
+    return client.launchedStatus.handleRefreshButton(interaction);
+  }
+
   if (interaction.customId == "Bot_noticeTicket") {
     return require(`${process.cwd()}/src/commands/tickets/notice.js`)(
       client,
